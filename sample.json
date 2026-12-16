@@ -1,0 +1,22 @@
+[
+  {
+    "id": "A",
+    "district": "West",
+    "reply": "Yes"
+  },
+  {
+    "id": "B",
+    "district": "West",
+    "reply": null
+  },
+  {
+    "id": "C",
+    "district": "South",
+    "reply": "No"
+  },
+  {
+    "id": "D",
+    "district": "South",
+    "reply": "Yes"
+  }
+]
