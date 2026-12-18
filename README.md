@@ -1,6 +1,6 @@
 # Calculate response coverage
 
-**Public surveys** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3109) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#calculate-response-coverage)
+**Public surveys** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3109)
 
 **Did everyone answer the question?** A survey team has four invitations. Counting the forms as answers would make the poll look more complete than it is.
 
